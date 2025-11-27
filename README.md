@@ -5,6 +5,12 @@
 [![Focus: Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-red)]()
 [![Status: Active](https://img.shields.io/badge/Lab_Status-Active-brightgreen)]()
 
+## 📸 HomeLab Overview (Real Setup)
+
+![My HomeLab Setup](homelabphoto.png)
+
+---
+
 ## Overview
 This is my personal HomeLab, built to study Linux, networking, virtualization, and the fundamentals of penetration testing.  
 The environment is intentionally minimal, stable, and fully isolated, allowing safe experimentation without external exposure.
@@ -16,42 +22,39 @@ The environment is intentionally minimal, stable, and fully isolated, allowing s
 ## Network Layout
 A dedicated and isolated internal network:
 
-- pfSense for routing, NAT, and segmentation  
+- pfSense for routing, NAT and segmentation  
 - No outbound exposure  
 - Internal-only communication between VMs  
 
-The goal is to simulate a realistic but controlled small-scale corporate network.
+This simulates a small-scale but realistic corporate environment.
 
 ## Virtual Machines
 
-### Kali Linux — Attacker
+### 🐉 Kali Linux — Attacker
 - Tools: Nmap, Nikto, Metasploit, BurpSuite  
 - Focus: enumeration, scanning, vulnerability testing
 
-### pfSense — Firewall & Router
+### 🛡️ pfSense — Firewall & Router
 - NAT, DNS, DHCP  
-- Internal routing and packet filtering  
-- Traffic visualization
+- Internal routing  
+- Packet filtering & monitoring
 
-### Ubuntu Server — Linux Target
+### 🐧 Ubuntu Server — Linux Target
 - Services: SSH, Apache, DVWA  
-- Used for Linux attack paths and privilege escalation practice
+- Used for enumeration, privilege escalation, web exploitation
 
-### Windows 11 — Windows Target
+### 🪟 Windows 11 — Windows Target
 - SMB, RDP, PowerShell  
-- Used for Windows enumeration and lateral movement testing
+- Used for Windows enumeration and lateral movement practice
 
 ## Lab Objectives
-- Strengthen Linux and networking skills  
+- Strengthen Linux and networking fundamentals  
 - Practice real-world pentesting workflows  
-- Create reproducible testing environments  
-- Build foundations for future certifications (Security+, Pentest+, OSCP mindset)
-
-## Screenshots
-*(Add terminal shots, pfSense UI, VM overview, etc.)*
+- Build reproducible testing environments  
+- Prepare for Security+, Pentest+ and OSCP-style methodologies
 
 ## Notes
-This lab evolves over time: new services, new snapshots, new network segments, and more advanced setups.  
+This lab evolves continuously with new snapshots, services and configurations.  
 It acts as a long-term training environment for cybersecurity development.
 
 ## Upcoming Additions
@@ -60,4 +63,3 @@ It acts as a long-term training environment for cybersecurity development.
 - Centralized logging (ELK / Graylog)  
 - Grafana monitoring dashboard  
 - Reverse-proxy experiments  
-Add README for HomeLab
